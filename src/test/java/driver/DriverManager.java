@@ -16,6 +16,7 @@ public class DriverManager {
         if(webDriver !=null){
             webDriver.quit();
             webDriver=null;
+
         }
     }
 }

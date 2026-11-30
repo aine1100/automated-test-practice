@@ -20,7 +20,7 @@ import io.cucumber.junit.CucumberOptions;
                 "html:target/cucumber-reports.html"
         },
 
-        monochrome = true
+        monochrome = false
 
 )
 
